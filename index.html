@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vraj Builds</title>
-<meta name="claude:search" content="The website of an independent iPhone app studio that presents its apps one at a time using their real designs. Uptick, a habit tracker where every habit is a candle and has a price, is shown on warm cream with its real screen and candles and a download button; Sill, a couples app set on a sunny windowsill, is shown as coming soon. Like an indie app landing page.">
+<meta name="claude:search" content="The website of an independent iPhone app studio that presents its apps one at a time using their real designs. Uptick, a habit tracker where every habit is a candle and has a price, is shown on warm cream with real app screens, a swipeable tour of the app and a download button; Sill, a couples app set on a sunny windowsill, is shown as coming soon. Like an indie app landing page.">
 <meta name="description" content="Vraj Builds makes thoughtful iPhone apps. Meet Uptick, the habit tracker that works like a portfolio, and Sill, a window for two, coming soon.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,26 +74,23 @@ nav ul a:hover{color:var(--ink);background:var(--line)}
 .uptick .desc,.uptick .points span,.uptick .hint{color:var(--soft)}
 .uptick .dl{background:var(--ink);color:var(--bg);box-shadow:0 14px 26px -16px rgba(58,29,16,.8)}
 .tagline{font-weight:900;font-size:15px;letter-spacing:-.01em;margin-top:22px;color:var(--ink)}
-.stage{position:relative;border-radius:32px;background:radial-gradient(80% 70% at 50% 100%,light-dark(#ffefc6,#4a3617),transparent 70%),var(--butter);height:clamp(440px,48vw,560px);overflow:hidden;display:flex;justify-content:center;align-items:flex-end}
-.stage .glow{position:absolute;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,120,.7),transparent);top:8%;left:50%;transform:translateX(-50%)}
-.stage .screen{position:relative;width:min(300px,72%);margin-bottom:-2px;filter:drop-shadow(0 24px 30px rgba(120,70,10,.3))}
-.stage .screen img{border-radius:34px 34px 0 0;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent);mask-image:linear-gradient(180deg,#000 82%,transparent)}
-.stage .cap{position:absolute;top:22px;left:24px;right:24px;font-weight:800;font-size:15px;color:light-dark(#6b4a1f,#e8c98f)}
-.candles{margin-top:clamp(40px,5vw,72px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.candles figure{margin:0}
-.candles img{width:100%;-webkit-mask-image:radial-gradient(70% 80% at 50% 55%,#000 60%,transparent 100%);mask-image:radial-gradient(70% 80% at 50% 55%,#000 60%,transparent 100%)}
-.candles .names{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;font-size:13px;font-weight:800;color:var(--soft);margin-top:4px}
-.candles h3{font-size:clamp(26px,3vw,36px);font-weight:900;letter-spacing:-.025em;line-height:1.1}
-.candles p{color:var(--soft);margin-top:12px;max-width:40ch}
-.month{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.month figure{margin:0;border-radius:28px;overflow:hidden;background:var(--butter)}
-.month h3{font-size:clamp(26px,3vw,36px);font-weight:900;letter-spacing:-.025em;line-height:1.1}
-.month p{color:var(--soft);margin-top:12px;max-width:40ch}
-.tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
-.tag{background:#f3e7cf;color:#3a1d10;border-radius:6px;padding:6px 12px 6px 22px;font-weight:800;font-size:14px;position:relative;box-shadow:0 6px 12px -8px rgba(58,29,16,.5);transform:rotate(var(--r,-2deg))}
-.tag::before{content:"";position:absolute;left:9px;top:50%;width:6px;height:6px;border-radius:50%;background:#a08a6a;transform:translateY(-50%)}
-.tag small{display:block;font-size:11px;font-weight:700;color:#6b5a45;line-height:1.1}
-.tag b{color:var(--green)}
+.stage{position:relative;border-radius:32px;background:radial-gradient(80% 70% at 50% 100%,light-dark(#ffefc6,#4a3617),transparent 70%),var(--butter);padding:clamp(28px,4vw,48px) clamp(12px,2vw,28px);display:flex;justify-content:center;align-items:center;gap:clamp(10px,1.6vw,18px);overflow:hidden}
+.stage .glow{position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,120,.65),transparent);top:10%;left:50%;transform:translateX(-50%)}
+.stage .ph{position:relative;margin:0;flex:0 1 200px}
+.stage .ph.mid{flex-basis:230px;z-index:1}
+.stage .ph.side{transform:translateY(22px);opacity:.96}
+.uptick .phone .scr{background:#fbf3e6}
+.tour{margin-top:clamp(44px,5vw,72px)}
+.tourhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:end}
+.tourhead h3{font-size:clamp(26px,3vw,36px);font-weight:900;letter-spacing:-.025em;line-height:1.1}
+.tourhead p{color:var(--soft);grid-column:1}
+.arrows{grid-column:2;grid-row:1/3;display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);font:800 24px/1 Figtree,sans-serif;cursor:pointer}
+.arrows button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 4px 12px;margin-top:6px;scrollbar-width:thin}
+.rail figure{margin:0;flex:0 0 clamp(170px,19vw,210px);scroll-snap-align:start;display:flex;flex-direction:column;gap:12px}
+.rail figcaption b{display:block;font-weight:800;font-size:16px}
+.rail figcaption span{color:var(--soft);font-size:14px;line-height:1.4;display:block}
 
 /* Sill */
 .sill{background:linear-gradient(180deg,var(--sill),var(--sill2));color:var(--sill-ink)}
@@ -138,12 +135,13 @@ footer{color:var(--soft);font-size:15px;padding-top:0}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
 
 @media(max-width:940px){
-  .chapter .wrap.top,.candles,.month,.pair,.faq .wrap,.follow .box{grid-template-columns:minmax(0,1fr)}
+  .chapter .wrap.top,.pair,.faq .wrap,.follow .box{grid-template-columns:minmax(0,1fr)}
   .links{justify-content:flex-start}
   .sill .phones{order:2}
 }
 @media(max-width:600px){
   .phones figure{flex:0 1 48%}
+  .stage .ph.side{display:none}.stage .ph.mid{flex-basis:62%}
   .phones figure:first-child{transform:none}
   nav ul a{padding:0 9px;font-size:15px}
 }
@@ -201,33 +199,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       </div>
       <div class="stage">
         <div class="glow"></div>
-        <p class="cap">A habit you're quitting, a month in</p>
-        <div class="screen"><img src="assets/uptick-screen-email.jpg" alt="Uptick's habit screen for 'Email in bed': price $27.56, up 22.6% in 30 days, with a blue candle under glass beside the chart"></div>
+        <figure class="ph side"><div class="phone"><div class="scr"><img src="assets/uptick-habits.jpg" alt="Uptick's Habits page: candles of different heights for each habit, with their prices"></div></div></figure>
+        <figure class="ph mid"><div class="phone"><div class="scr"><img src="assets/uptick-today-lit.jpg" alt="Uptick's Today page: a lit purple candle for Read 20 minutes after dinner, with a score of 97"></div></div></figure>
+        <figure class="ph side"><div class="phone"><div class="scr"><img src="assets/uptick-email-in-bed.jpg" alt="A habit being quit, Email in bed, priced at $27.56 and up 22.6% in 30 days"></div></div></figure>
       </div>
     </div>
 
-    <div class="wrap candles">
-      <figure>
-        <img src="assets/uptick-candles-row.jpg" alt="Five candles of rising height in pink, purple, teal, gold and orange, each stamped with a small icon">
-        <div class="names" aria-hidden="true"><span>Call a friend</span><span>Read</span><span>Workout</span><span>Save</span><span>Study</span></div>
-      </figure>
-      <div>
-        <h3>Every habit gets its own candle.</h3>
-        <p>Each one has a colour and a little stamp. The longer you keep it, the taller it grows, so your progress looks like something real on the shelf.</p>
-        <div class="tags">
-          <span class="tag" style="--r:-3deg"><small>Sleep</small><b>▲ 7h 45m</b></span>
-          <span class="tag" style="--r:2deg"><small>Steps</small><b>▲ 8,940</b></span>
-          <span class="tag" style="--r:-1deg"><small>Savings</small><b>▲ $897</b></span>
-        </div>
+    <div class="wrap tour">
+      <div class="tourhead">
+        <h3>Inside Uptick</h3>
+        <p>Real screens from the app. Swipe or use the arrows to look around.</p>
+        <div class="arrows"><button type="button" id="prev" aria-label="Previous screen">‹</button><button type="button" id="next" aria-label="Next screen">›</button></div>
       </div>
-    </div>
-
-    <div class="wrap month">
-      <div>
-        <h3>Miss one day in 30, you still kept 97%.</h3>
-        <p>Uptick shows the whole month, not just the streak, so one bad day stays one bad day. The only rule: don't miss twice.</p>
-      </div>
-      <figure><img src="assets/uptick-candles-grid.jpg" alt="Thirty small candles in a grid, all lit except one"></figure>
+      <div class="rail" id="rail"></div>
     </div>
   </section>
 
@@ -325,6 +309,25 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   document.getElementById("social-links").innerHTML = live.length
     ? live.map(s => `<a href="${esc(s.url)}">${esc(s.label)}</a>`).join("")
     : "<span>Social links coming soon</span>";
+  /* Uptick tour: real app screens */
+  const SHOTS = [
+    ["today-lit", "Today", "Your next habit, lit and ready."],
+    ["habits", "Your habits", "Every habit is a candle with a price."],
+    ["email-in-bed", "Quitting a habit", "Clean days push the price up."],
+    ["workout", "Building a habit", "Watch the line climb, week by week."],
+    ["score", "Your score", "How well you're keeping your plan."],
+    ["timer", "Two-minute start", "On a bad day, two minutes still counts."],
+    ["setup", "New habit", "Pick the days and the reason."],
+    ["you", "Your why", "The person you're becoming, in your words."]
+  ];
+  const rail = document.getElementById("rail");
+  rail.innerHTML = SHOTS.map(([f, t, d]) => `<figure><div class="phone"><div class="scr"><img src="assets/uptick-${f}.jpg" alt="Uptick screen: ${t}" loading="lazy"></div></div><figcaption><b>${t}</b><span>${d}</span></figcaption></figure>`).join("");
+  const step = dir => { const f = rail.querySelector("figure"); rail.scrollBy({ left: dir * (f ? f.offsetWidth + 18 : 200), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
+  document.getElementById("prev").addEventListener("click", () => step(-1));
+  document.getElementById("next").addEventListener("click", () => step(1));
+  rail.tabIndex = 0;
+  rail.setAttribute("aria-label", "Uptick screens");
+  rail.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); step(1); } if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); } });
 }
 </script>
 </body>
