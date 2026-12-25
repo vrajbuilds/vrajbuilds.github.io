@@ -14,4 +14,4 @@ Open `index.html` in a browser. No build step.
 
 ## Hosting
 
-Served with GitHub Pages from the `main` branch.
+Served with GitHub Pages from the `main` branch at vrajbuilds.github.io.

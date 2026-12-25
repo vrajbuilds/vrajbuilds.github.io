@@ -4,163 +4,179 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vraj Builds</title>
-<meta name="claude:search" content="A playful, polished website for an independent iPhone app studio. It opens on a bright blue band with two tilted phones, then gives each app its own coloured section: a habit app drawn as stocks and candles under glass, and a cosy couples app set on a sunny windowsill. Like an indie app studio or product portfolio landing page.">
-<meta name="description" content="Vraj Builds is an independent studio making small, useful, delightful apps for iPhone.">
+<meta name="claude:search" content="The website of an independent iPhone app studio. It opens on a sunlit wooden shelf with two phones standing on it, then gives each app a section with its screens, how it works and what it does, followed by common questions and links to follow along. Like an indie app studio or product portfolio site.">
+<meta name="description" content="Vraj Builds is an independent studio making small, useful apps for iPhone: Uptick and Sill.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..800,100&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
-  --bg:light-dark(#fbfaf6,#0f1118);--ink:light-dark(#14161f,#eef0f6);--soft:light-dark(#545a6b,#a8aec0);
-  --line:light-dark(#e4e1d8,#262b3a);--card:light-dark(#fff,#171b28);
-  --blue:#3150ff;--blue-d:#1f37d6;--sun:#ffd54d;--red:#e5482e;
-  --up-bg:light-dark(#eceffe,#121735);--up-ink:light-dark(#18256b,#dfe4ff);--up-blue:#3d5afe;--up-soft:light-dark(#4d5aa0,#9fabe6);
-  --sill-bg:light-dark(#ecd88c,#2a2412);--sill-ink:light-dark(#2b2410,#f4e9c0);--sill-soft:light-dark(#5e5126,#cbbd8a);--sill-wood:light-dark(#d9c271,#3a321a)}
+  --bg:light-dark(#f4eee3,#16120d);--ink:light-dark(#2a2117,#f1e9dc);--soft:light-dark(#6b5e4c,#b9ab95);
+  --line:light-dark(#e2d8c6,#2e271e);--card:light-dark(#fbf8f2,#1f1a14);
+  --wall:light-dark(#efe6d6,#1c1711);--wood:light-dark(#c9a46e,#5a4126);--wood-d:light-dark(#a9824e,#3f2d1a);
+  --up:light-dark(#e9e8f6,#17172b);--up-ink:light-dark(#1f2160,#e3e4ff);--up-soft:light-dark(#555a92,#a6a9de);--violet:#6f63e8;
+  --sill:light-dark(#e8d28a,#2b2414);--sill-ink:light-dark(#2e2510,#f3e8c4);--sill-soft:light-dark(#5f5026,#cdbf8f);--red:#d4452c;
+  --accent:#d4452c}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 img{max-width:100%;display:block}
-.band{padding-block:clamp(48px,7vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin-inline:auto}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100;line-height:1.04;margin:0;font-weight:700;letter-spacing:-.015em}
-h1{font-size:clamp(40px,6vw,72px)}
-h2{font-size:clamp(34px,4.4vw,56px)}
-h3{font-size:22px;line-height:1.15}
+.band{padding-block:clamp(56px,7vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin-inline:auto}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:800;letter-spacing:-.025em}
+h1{font-size:clamp(40px,5.6vw,68px)}
+h2{font-size:clamp(34px,4.2vw,52px)}
+h3{font-size:20px;letter-spacing:-.01em;line-height:1.2}
 p{margin:0}
-a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:8px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
 
 /* nav */
-nav{position:sticky;top:0;z-index:10;background:var(--blue);color:#fff;padding:12px max(5vw,16px)}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;font:700 21px/1 Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100;text-decoration:none}
-.mark{width:36px;height:36px;border-radius:11px;background:#fff;display:grid;place-items:center;transform:rotate(-6deg)}
-nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
-nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;text-decoration:none;font-weight:500}
-nav ul a:hover{background:rgba(255,255,255,.15)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.02em;text-decoration:none}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px;color:var(--soft)}
+nav ul a:hover{color:var(--ink);background:var(--line)}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .15s}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(-2px)}
-.btn.white{background:#fff;color:var(--blue-d)}
-.btn.line{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.btn.dark{background:var(--ink);color:var(--bg);box-shadow:0 10px 20px -12px rgba(42,33,23,.7)}
+.btn.ghost{box-shadow:inset 0 0 0 1.5px var(--ink)}
 
 /* hero */
-.hero{background:var(--blue);color:#fff;padding-bottom:0;overflow:hidden;position:relative}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center}
-.hero .copy{padding-bottom:clamp(40px,6vw,96px)}
-.hero .lede{font-size:clamp(17px,1.6vw,20px);max-width:36ch;margin-top:22px;color:#e1e6ff}
-.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.duo{position:relative;height:clamp(420px,46vw,600px);display:flex;justify-content:center;align-items:flex-end}
-.duo .blob{position:absolute;inset:auto 0 -30% 0;margin:auto;width:110%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 40%,#5873ff,#3150ff 62%)}
-.duo .ph{position:absolute;bottom:-40px;width:clamp(190px,22vw,270px)}
-.duo .ph.a{left:6%;transform:rotate(-8deg);z-index:2}
-.duo .ph.b{right:6%;transform:rotate(7deg);bottom:-10px}
-.sticker{position:absolute;z-index:3;background:#fff;color:#14161f;border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;box-shadow:0 10px 24px -12px rgba(0,0,0,.5);white-space:nowrap}
-.sticker.s1{left:0;top:16%;transform:rotate(-6deg)}
-.sticker.s2{right:0;top:8%;transform:rotate(5deg);background:var(--sun)}
-.sticker i{font-style:normal;color:#1aa35d}
+.hero{padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.hero .lede{font-size:clamp(18px,1.6vw,20px);color:var(--soft);max-width:38ch;margin-top:22px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.facts b{display:block;font-size:26px;font-weight:800;letter-spacing:-.02em}
+.facts span{color:var(--soft);font-size:15px}
 
-/* phone frame */
-.phone{background:#0c0d12;border-radius:40px;padding:9px;box-shadow:0 30px 60px -24px rgba(5,10,40,.6),inset 0 0 0 1.5px #343949}
-.phone .scr{border-radius:32px;overflow:hidden;aspect-ratio:9/19.5;position:relative;background:#fff}
+/* the shelf scene */
+.scene{position:relative;border-radius:28px;overflow:hidden;background:
+  linear-gradient(115deg,transparent 0 30%,rgba(255,236,190,.55) 30% 40%,transparent 40% 48%,rgba(255,236,190,.4) 48% 56%,transparent 56%),
+  radial-gradient(120% 90% at 80% 0%,light-dark(#fff6e4,#2a2116),transparent 60%),var(--wall);
+  padding:clamp(28px,4vw,48px) clamp(16px,3vw,40px) 0;box-shadow:inset 0 0 0 1px var(--line)}
+.scene .row{position:relative;z-index:2;display:flex;justify-content:center;align-items:flex-end;gap:clamp(14px,3vw,36px)}
+.scene .item{display:flex;flex-direction:column;align-items:center}
+.scene .phone{width:clamp(150px,17vw,220px)}
+.scene .jar{width:clamp(70px,8vw,100px);margin-bottom:-2px}
+.ledge{position:relative;z-index:1;height:46px;margin:0 calc(-1*clamp(16px,3vw,40px));background:linear-gradient(180deg,light-dark(#ddbd86,#6a4d2d) 0 10px,var(--wood) 10px 30px,var(--wood-d) 30px);box-shadow:0 -1px 0 rgba(255,255,255,.4) inset}
+.shadow{height:14px;width:90%;margin-top:-8px;background:radial-gradient(closest-side,rgba(40,25,10,.35),transparent);position:relative;z-index:1}
+.labels{display:flex;justify-content:center;gap:clamp(14px,3vw,36px);padding:14px 0 18px;background:var(--wood-d);margin:0 calc(-1*clamp(16px,3vw,40px));color:light-dark(#fff7ea,#f1e9dc);font-weight:700;font-size:15px}
+.labels span{width:clamp(150px,17vw,220px);text-align:center}
+.labels i{width:clamp(70px,8vw,100px)}
+
+/* phone */
+.phone{background:#121212;border-radius:38px;padding:8px;box-shadow:0 2px 0 #3b3b3b inset,0 0 0 1.5px #2a2a2a,0 26px 40px -22px rgba(30,20,10,.6)}
+.phone .scr{border-radius:31px;overflow:hidden;aspect-ratio:9/19.5;position:relative;background:#fff}
 .phone .scr img{width:100%;height:100%;object-fit:cover}
-.phone .island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:32%;height:22px;border-radius:12px;background:#000;z-index:2}
+.phone .island{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:32%;height:20px;border-radius:12px;background:#000;z-index:2}
 
-/* drawn Uptick screen */
-.ut{position:absolute;inset:0;background:linear-gradient(180deg,#f3f5ff 0%,#e4e9ff 55%,#f7f8ff 100%);color:#18256b;font-family:"Instrument Sans",system-ui,sans-serif;padding:44px 14px 14px;display:flex;flex-direction:column;gap:8px}
+/* Uptick screen drawn from the app */
+.ut{position:absolute;inset:0;background:linear-gradient(180deg,#f4f4fd 0%,#e7e7fa 55%,#f6f6fd 100%);color:#1f2160;padding:40px 12px 12px;display:flex;flex-direction:column;gap:7px;font-family:Figtree,system-ui,sans-serif}
 .ut .bar{display:flex;justify-content:space-between;align-items:center}
-.ut .chip{width:24px;height:24px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:12px;color:#3d5afe}
+.ut .chip{width:22px;height:22px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:12px;color:var(--violet)}
 .ut .edit{font-size:10px;background:#fff;border-radius:999px;padding:3px 9px}
-.ut .name{font-weight:700;font-size:15px;margin-top:4px}
-.ut .price{font-weight:700;font-size:30px;line-height:1;letter-spacing:-.02em}
-.ut .price small{font-size:17px;color:#3d5afe}
-.ut .chg{font-size:10px;color:#3d5afe}
+.ut .name{font-weight:800;font-size:14px;margin-top:2px}
+.ut .price{font-weight:800;font-size:28px;line-height:1;letter-spacing:-.02em}
+.ut .price small{font-size:16px;color:#4b55e0}
+.ut .chg{font-size:10px;color:#4b55e0}
 .ut svg{width:100%;height:auto;flex:none}
-.ut .seg{display:flex;background:#e2e6fb;border-radius:999px;padding:3px;font-size:9px;text-align:center}
-.ut .seg span{flex:1;padding:3px 0;border-radius:999px;color:#5866a8}
-.ut .seg span.on{background:#fff;color:#18256b;font-weight:600}
-.ut .msg{font-size:10px;line-height:1.35}.ut .msg b{font-weight:600}.ut .msg span{color:#3d5afe}
-.ut .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;justify-items:center;margin-top:2px}
-.ut .grid i{width:9px;height:9px;border-radius:50%;background:#f39a1e}
-.ut .grid i.m{background:transparent;box-shadow:inset 0 0 0 1.3px #5e78ff}
-.ut .lbl{display:flex;justify-content:space-between;font-size:9px;color:#5866a8;margin-top:2px}
+.ut .seg{display:flex;background:#e0e0f6;border-radius:999px;padding:3px;font-size:9px;text-align:center}
+.ut .seg span{flex:1;padding:3px 0;border-radius:999px;color:#5a5d99}
+.ut .seg span.on{background:#fff;color:#1f2160;font-weight:700}
+.ut .msg{font-size:9.5px;line-height:1.35}.ut .msg b{font-weight:700}.ut .msg span{color:#4b55e0}
+.ut .lbl{display:flex;justify-content:space-between;font-size:9px;color:#5a5d99}
+.ut .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;justify-items:center}
+.ut .grid i{width:8px;height:8px;border-radius:50%;background:#ef9a2a}
+.ut .grid i.m{background:transparent;box-shadow:inset 0 0 0 1.3px #6f63e8}
 
-/* app strip */
-.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:36px}
-.tile{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:center;padding:20px;border-radius:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:transform .15s}
-.tile:hover{transform:translateY(-3px)}
-.tile .ic{width:72px;height:72px;border-radius:18px;display:grid;place-items:center;box-shadow:0 10px 22px -12px rgba(0,0,0,.5)}
-.tile b{display:block;font:700 22px/1.1 Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100}
-.tile span{color:var(--soft);font-size:15px}
-.tile.soon{border-style:dashed;background:transparent}
+/* apps overview */
 .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
 .head p{color:var(--soft);max-width:44ch}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:36px}
+.tile{display:grid;grid-template-columns:68px minmax(0,1fr);gap:16px;align-items:center;padding:20px;border-radius:22px;background:var(--card);box-shadow:0 1px 0 var(--line),0 14px 30px -24px rgba(42,33,23,.5);text-decoration:none;transition:transform .15s}
+.tile:hover{transform:translateY(-3px)}
+.tile .ic{width:68px;height:68px;border-radius:17px;display:grid;place-items:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 8px 16px -10px rgba(0,0,0,.45)}
+.tile b{display:block;font-size:21px;font-weight:800;letter-spacing:-.02em}
+.tile span{color:var(--soft);font-size:15px;line-height:1.4;display:block}
+.tile em{font-style:normal;font-size:13px;font-weight:700;color:var(--accent)}
+.tile.soon{background:transparent;box-shadow:inset 0 0 0 1.5px var(--line)}
 
-/* app showcases */
-.show .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
-.status{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;margin-bottom:18px}
+/* app sections */
+.app .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;padding:6px 12px;border-radius:999px;margin-bottom:18px}
 .status::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
-.show .lead{font-size:clamp(18px,1.7vw,21px);margin-top:18px;max-width:40ch}
-.feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;margin-top:34px}
-.feat h3{font-size:19px;font-family:"Instrument Sans",system-ui,sans-serif;font-weight:700;letter-spacing:0}
-.feat p{margin-top:6px;font-size:16px}
+.app .lead{font-size:clamp(18px,1.7vw,21px);margin-top:18px;max-width:40ch}
+.who{margin-top:18px;font-size:16px}
+.who b{font-weight:700}
+.gallery{display:flex;justify-content:center;align-items:flex-end;gap:clamp(14px,2.5vw,28px)}
+.gallery .phone{width:min(240px,46%)}
+.gallery figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px}
+.gallery figcaption{font-size:14px;font-weight:600;text-align:center}
+.photo{background:#fffdf7;padding:10px;border-radius:14px;box-shadow:0 22px 36px -22px rgba(60,40,0,.55)}
+.photo img{border-radius:8px}
+
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(40px,5vw,64px)}
+.step{border-radius:22px;padding:22px}
+.step .n{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:16px;margin-bottom:14px}
+.step p{margin-top:6px;font-size:16px}
+.feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:40px;padding-top:32px}
 .feat .fi{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;margin-bottom:12px}
+.feat h3{font-size:18px}
+.feat p{margin-top:6px;font-size:15.5px}
 
-.uptick{background:var(--up-bg);color:var(--up-ink)}
-.uptick .status{background:light-dark(#dfe5ff,#1d2556);color:var(--up-blue)}
-.uptick .feat p,.uptick .lead{color:var(--up-soft)}
-.uptick .feat .fi{background:var(--up-blue)}
-.uptick .stage{position:relative;display:flex;justify-content:center;gap:20px;align-items:center}
-.uptick .stage .phone{width:min(300px,70%)}
-.dome{position:absolute;right:2%;bottom:6%;width:clamp(96px,13vw,150px);filter:drop-shadow(0 20px 26px rgba(30,40,120,.35))}
+.uptick{background:var(--up);color:var(--up-ink)}
+.uptick .status{background:light-dark(#dddcf4,#24244a);color:var(--violet)}
+.uptick .lead,.uptick .who,.uptick .step p,.uptick .feat p{color:var(--up-soft)}
+.uptick .step{background:light-dark(#f6f5fc,#1e1e38)}
+.uptick .step .n,.uptick .feat .fi{background:var(--violet);color:#fff}
+.uptick .feats{border-top:1px solid light-dark(#d3d1ee,#2c2c50)}
+.uptick .gallery .dome{width:min(140px,30%);margin-bottom:6px}
 
-.sill{background:var(--sill-bg);color:var(--sill-ink)}
-.sill .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.sill .status{background:light-dark(#f6e8ad,#3b3319);color:var(--red)}
-.sill .feat p,.sill .lead{color:var(--sill-soft)}
-.sill .feat .fi{background:var(--red)}
-.sill .stage{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:18px;align-items:center}
-.sill .stage .phone{transform:rotate(-3deg)}
-.polaroid{background:#fffdf5;padding:10px 10px 40px;border-radius:6px;box-shadow:0 24px 40px -20px rgba(60,40,0,.55);transform:rotate(4deg);position:relative}
-.polaroid img{border-radius:3px}
-.polaroid span{position:absolute;left:0;right:0;bottom:10px;text-align:center;font:600 16px/1 Fraunces,Georgia,serif;color:#2b2410}
-.sill .stage .note{grid-column:2;font-size:13px;color:var(--sill-soft)}
-.sill h2 em{font-style:italic;font-weight:600}
+.sill{background:var(--sill);color:var(--sill-ink)}
+.sill .status{background:light-dark(#f3e4ad,#3a3119);color:var(--red)}
+.sill .lead,.sill .who,.sill .step p,.sill .feat p{color:var(--sill-soft)}
+.sill .step{background:light-dark(#f2e2a8,#332a17)}
+.sill .step .n,.sill .feat .fi{background:var(--red);color:#fff}
+.sill .feats{border-top:1px solid light-dark(#d6bd6d,#3d3420)}
+.sill .gallery .photo{width:min(300px,52%);transform:rotate(2deg)}
 
-/* how */
-.how{background:var(--ink);color:var(--bg)}
-.how .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr);gap:clamp(28px,5vw,80px)}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.card{border-radius:24px;padding:24px;background:light-dark(#1e2130,#eceef4);color:var(--bg)}
-.card .n{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px}
-.card h3{font-size:21px}
-.card p{margin-top:8px;opacity:.8;font-size:16px}
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(28px,5vw,80px)}
+.faq p.sub{color:var(--soft);margin-top:14px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;font-weight:700;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;font-weight:500;color:var(--soft);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 20px;color:var(--soft);max-width:60ch}
 
 /* follow */
-.follow .box{background:var(--sun);color:#14161f;border-radius:36px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center;position:relative;overflow:hidden}
-.follow .box p{margin-top:14px;max-width:44ch}
-.follow .links{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end;position:relative}
-.follow .btn{background:#14161f;color:#fff}
-.follow .btn.alt{background:transparent;color:#14161f;box-shadow:inset 0 0 0 1.5px #14161f}
-.follow .soonlinks{font-weight:600}
+.follow .box{background:light-dark(#2a2117,#f1e9dc);color:light-dark(#f4eee3,#2a2117);border-radius:32px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center}
+.follow .box p{margin-top:14px;max-width:46ch;opacity:.8}
+.follow .links{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+.follow .btn{background:light-dark(#f4eee3,#2a2117);color:light-dark(#2a2117,#f4eee3)}
+.follow .btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.follow .soonlinks{font-weight:700;opacity:.85}
 
 footer{color:var(--soft);font-size:15px;padding-top:0}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
 
-@media(max-width:900px){
-  .hero .wrap,.show .wrap,.sill .wrap,.how .wrap,.follow .box{grid-template-columns:minmax(0,1fr)}
-  .hero .copy{padding-bottom:8px}
-  .cards{grid-template-columns:minmax(0,1fr)}
+@media(max-width:920px){
+  .hero .wrap,.app .top,.faq .wrap,.follow .box{grid-template-columns:minmax(0,1fr)}
+  .feats{grid-template-columns:repeat(2,minmax(0,1fr))}
   .follow .links{justify-content:flex-start}
-  .sill .stage{order:2}
 }
-@media(max-width:560px){
-  .feats{grid-template-columns:minmax(0,1fr)}
-  .duo .ph{width:46%}.duo .ph.a{left:2%}.duo .ph.b{right:2%}
-  .sticker{font-size:13px}
-  nav ul a{padding:0 10px}
+@media(max-width:600px){
+  .steps,.feats{grid-template-columns:minmax(0,1fr)}
+  nav ul a{padding:0 9px;font-size:15px}
+  .scene .jar,.labels i{display:none}
+  .scene .phone,.labels span{width:42%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.btn:hover,.tile:hover{transform:none}}
 </style>
@@ -170,12 +186,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <nav aria-label="Main">
   <div class="wrap">
     <a class="brand" href="#top">
-      <span class="mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20"><rect x="2" y="11" width="4" height="7" rx="2" fill="#3150ff"/><rect x="8" y="6" width="4" height="12" rx="2" fill="#3150ff"/><rect x="14" y="2" width="4" height="16" rx="2" fill="#e5482e"/></svg></span>
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="9" fill="#2a2117"/><rect x="7" y="15" width="4" height="9" rx="1.5" fill="#f4eee3"/><rect x="13" y="11" width="4" height="13" rx="1.5" fill="#f4eee3"/><rect x="19" y="8" width="4" height="16" rx="1.5" fill="#d4452c"/><path d="M21 3.5c1.2 1.6 1.6 2.4 1.6 3.1a1.6 1.6 0 0 1-3.2 0c0-.7.4-1.5 1.6-3.1z" fill="#f2b33d"/></svg>
       <span data-studio>Vraj Builds</span>
     </a>
     <ul>
       <li><a href="#apps">Apps</a></li>
-      <li><a href="#how">How we build</a></li>
+      <li><a href="#faq">Questions</a></li>
       <li><a href="#follow">Follow</a></li>
     </ul>
   </div>
@@ -183,20 +199,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <header class="band hero" id="top">
   <div class="wrap">
-    <div class="copy">
-      <h1>Small apps that make everyday life feel a little better.</h1>
-      <p class="lede"><span data-studio>Vraj Builds</span> is an independent studio making iPhone apps. Each one starts with one real problem, solves it well, and is made to feel good every time you open it.</p>
+    <div>
+      <h1>Small apps for the everyday stuff that matters.</h1>
+      <p class="lede"><span data-studio>Vraj Builds</span> is an independent studio making iPhone apps. Each one does one job well, with real materials, soft light and the small details that make it a pleasure to open.</p>
       <div class="cta">
-        <a class="btn white" href="#apps">Meet the apps</a>
-        <a class="btn line" href="#follow">Follow the build</a>
+        <a class="btn dark" href="#apps">See the apps</a>
+        <a class="btn ghost" href="#follow">Follow the build</a>
+      </div>
+      <div class="facts">
+        <div><b>2</b><span>apps in the works</span></div>
+        <div><b>iPhone</b><span>built for iOS</span></div>
+        <div><b>Indie</b><span>designed and built in-house</span></div>
       </div>
     </div>
-    <div class="duo" aria-hidden="true">
-      <div class="blob"></div>
-      <div class="sticker s1">Reading <i>▲ 4.2%</i></div>
-      <div class="sticker s2">A window for two</div>
-      <div class="ph a phone"><div class="scr"><div class="island"></div><div class="ut" data-uptick-screen></div></div></div>
-      <div class="ph b phone"><div class="scr"><div class="island"></div><img src="assets/sill-window.jpg" alt=""></div></div>
+    <div class="scene" aria-hidden="true">
+      <div class="row">
+        <div class="item"><div class="phone"><div class="scr"><div class="island"></div><div class="ut" data-uptick-screen></div></div></div></div>
+        <div class="item"><svg class="jar" viewBox="0 0 100 150" data-dome></svg></div>
+        <div class="item"><div class="phone"><div class="scr"><div class="island"></div><img src="assets/sill-window.jpg" alt=""></div></div></div>
+      </div>
+      <div class="ledge"></div>
+      <div class="labels"><span>Uptick</span><i></i><span>Sill</span></div>
     </div>
   </div>
 </header>
@@ -205,74 +228,82 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <section class="band" id="apps">
     <div class="wrap">
       <div class="head">
-        <h2>Our apps</h2>
-        <p>Every app is designed, built and looked after by the studio. More are on the way.</p>
+        <h2>The apps</h2>
+        <p>Each app is designed, built and looked after by the studio. Tap one to see how it works.</p>
       </div>
       <div class="strip" id="app-strip"></div>
     </div>
   </section>
 
   <!-- ===== Uptick ===== -->
-  <section class="band show uptick" id="uptick">
+  <section class="band app uptick" id="uptick">
     <div class="wrap">
-      <div>
-        <span class="status">Coming soon to the App Store</span>
-        <h2>Uptick</h2>
-        <p class="lead">Your habits, run like a portfolio. Every habit has a price that climbs with each clean day, so you can watch yourself grow.</p>
-        <div class="feats">
-          <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 14l5-5 3 3 6-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Habits as stocks</h3><p>Building a habit or quitting one, its price tells you how it's going at a glance.</p></div>
-          <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 6l5 6 3-3 6 7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>A slip is a small dip</h3><p>Missing a day doesn't wipe you out. The line dips, and you keep going.</p></div>
-          <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 3c2 3 3 4.5 3 6.5a3 3 0 0 1-6 0C7 7.5 8 6 10 3z" fill="#fff"/><rect x="7" y="12" width="6" height="6" rx="1.5" fill="#fff" opacity=".7"/></svg></div><h3>A candle for every habit</h3><p>Each habit burns under its own glass, a calm reminder that it's still lit.</p></div>
-          <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><g fill="#fff"><circle cx="5" cy="6" r="1.8"/><circle cx="10" cy="6" r="1.8"/><circle cx="15" cy="6" r="1.8"/><circle cx="5" cy="11" r="1.8"/><circle cx="10" cy="11" r="1.8" opacity=".5"/><circle cx="15" cy="11" r="1.8"/></g></svg></div><h3>Every day counts</h3><p>See your last five weeks of done and missed days, and the reason you started.</p></div>
+      <div class="top">
+        <div>
+          <span class="status">Coming soon to the App Store</span>
+          <h2>Uptick</h2>
+          <p class="lead">Your habits, run like a portfolio. Every habit has a price that climbs with each day you keep it, so progress is something you can actually see.</p>
+          <p class="who"><b>Good for:</b> anyone building a habit or quitting one, who's tired of streaks that reset to zero.</p>
+        </div>
+        <div class="gallery">
+          <figure><div class="phone"><div class="scr"><div class="island"></div><div class="ut" data-uptick-screen></div></div></div><figcaption>A habit's price over a month</figcaption></figure>
+          <svg class="dome" viewBox="0 0 100 150" data-dome aria-hidden="true"></svg>
         </div>
       </div>
-      <div class="stage">
-        <div class="phone"><div class="scr"><div class="island"></div><div class="ut" data-uptick-screen></div></div></div>
-        <svg class="dome" viewBox="0 0 120 170" aria-hidden="true">
-          <defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".5" stop-color="#fff" stop-opacity=".15"/><stop offset="1" stop-color="#fff" stop-opacity=".55"/></linearGradient>
-          <linearGradient id="wax" x1="0" x2="1"><stop offset="0" stop-color="#4f6bff"/><stop offset="1" stop-color="#2a45e0"/></linearGradient>
-          <radialGradient id="fl" cx=".5" cy=".7" r=".6"><stop offset="0" stop-color="#fff6c8"/><stop offset=".6" stop-color="#ffc94a"/><stop offset="1" stop-color="#ff9a1f" stop-opacity="0"/></radialGradient></defs>
-          <ellipse cx="60" cy="160" rx="52" ry="8" fill="#1b2a6b" opacity=".18"/>
-          <rect x="36" y="78" width="48" height="78" rx="6" fill="url(#wax)"/>
-          <ellipse cx="60" cy="79" rx="24" ry="5" fill="#7b91ff"/>
-          <path d="M60 70v8" stroke="#2b2b2b" stroke-width="2"/>
-          <path d="M60 44c6 9 8 14 8 19a8 8 0 0 1-16 0c0-5 2-10 8-19z" fill="url(#fl)"/>
-          <path d="M14 158V60a46 46 0 0 1 92 0v98" fill="url(#gl)" stroke="#fff" stroke-opacity=".9" stroke-width="2"/>
-          <path d="M26 70a34 40 0 0 1 20-34" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
-          <rect x="8" y="154" width="104" height="8" rx="4" fill="#c9d1f7"/>
-        </svg>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h3>Add a habit</h3><p>Pick something to build, like reading, or something to quit, like email in bed.</p></div>
+        <div class="step"><div class="n">2</div><h3>Keep it each day</h3><p>Every clean day nudges its price up. Its candle stays lit under the glass.</p></div>
+        <div class="step"><div class="n">3</div><h3>Watch it grow</h3><p>Miss a day and the line dips a little. Keep going and the trend still rises.</p></div>
+      </div>
+      <div class="feats">
+        <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 14l5-5 3 3 6-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Habits as stocks</h3><p>One price per habit tells you how it's really going.</p></div>
+        <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 6l5 6 3-3 6 7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>A slip is a small dip</h3><p>One missed day never wipes out weeks of work.</p></div>
+        <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 3c2 3 3 4.5 3 6.5a3 3 0 0 1-6 0C7 7.5 8 6 10 3z" fill="#fff"/></svg></div><h3>A candle per habit</h3><p>A calm, real-feeling reminder that it's still lit.</p></div>
+        <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><g fill="#fff"><circle cx="5" cy="6" r="1.8"/><circle cx="10" cy="6" r="1.8"/><circle cx="15" cy="6" r="1.8"/><circle cx="5" cy="11" r="1.8"/><circle cx="10" cy="11" r="1.8" opacity=".5"/><circle cx="15" cy="11" r="1.8"/></g></svg></div><h3>Five weeks at a glance</h3><p>Done and missed days, plus the reason you started.</p></div>
       </div>
     </div>
   </section>
 
   <!-- ===== Sill ===== -->
-  <section class="band show sill" id="sill">
+  <section class="band app sill" id="sill">
     <div class="wrap">
-      <div class="stage">
-        <div class="phone"><div class="scr"><div class="island"></div><img src="assets/sill-window.jpg" alt="Sill's home screen: a sunny window with a red lamp and a glass jar on the sill"></div></div>
-        <div class="polaroid"><img src="assets/sill-lamps.jpg" alt="A red lamp and a blue lamp side by side on the windowsill, one for each partner"><span>one lamp each</span></div>
-      </div>
-      <div>
-        <span class="status">In development</span>
-        <h2>Sill</h2>
-        <p class="lead">A window for two. Sill gives you and your person one shared windowsill, a small, warm place to check in on each other every day.</p>
-        <div class="feats">
-          <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><rect x="3" y="3" width="14" height="14" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M10 3v14M3 10h14" stroke="#fff" stroke-width="2"/></svg></div><h3>Just the two of you</h3><p>Share a one-time code and your partner joins your window. Nobody else gets in.</p></div>
-          <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M6 4v8M10 6v6M14 4v9" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><circle cx="6" cy="14" r="1.6" fill="#fff"/><circle cx="14" cy="15" r="1.6" fill="#fff"/></svg></div><h3>Notes in the fog</h3><p>Write on the fogged-up glass and they see it on their side.</p></div>
-          <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" fill="none" stroke="#fff" stroke-width="2"/><path d="M10 10l3-4" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></div><h3>How are you, really?</h3><p>Set the little mood dial so they know if it's an okay day or a tired one.</p></div>
-          <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><rect x="5" y="6" width="10" height="11" rx="2.5" fill="none" stroke="#fff" stroke-width="2"/><rect x="6" y="3" width="8" height="3" rx="1" fill="#fff"/></svg></div><h3>Keep the good bits</h3><p>Words, notes and moments you share are tucked away in the drawer to look back on.</p></div>
+      <div class="top">
+        <div class="gallery">
+          <figure><div class="phone"><div class="scr"><div class="island"></div><img src="assets/sill-window.jpg" alt="Sill's home screen: a sunny window with a red lamp and a glass jar on the sill"></div></div><figcaption>Your shared window</figcaption></figure>
+          <figure class="photo"><img src="assets/sill-lamps.jpg" alt="A red lamp and a blue lamp side by side on the windowsill, one for each partner"><figcaption>One lamp each</figcaption></figure>
         </div>
+        <div>
+          <span class="status">In development</span>
+          <h2>Sill</h2>
+          <p class="lead">A window for two. Sill gives you and your person one shared windowsill, a small, warm place to check in on each other every day.</p>
+          <p class="who"><b>Good for:</b> couples, near or far, who want something quieter than another chat thread.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h3>Open your window</h3><p>Start a window and pick your lamp colour.</p></div>
+        <div class="step"><div class="n">2</div><h3>Send one code</h3><p>Your partner joins with a one-time code. Nobody else can get in.</p></div>
+        <div class="step"><div class="n">3</div><h3>Check in each day</h3><p>Leave a note in the fog, set your mood and see when they're at the window.</p></div>
+      </div>
+      <div class="feats">
+        <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><rect x="3" y="3" width="14" height="14" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M10 3v14M3 10h14" stroke="#fff" stroke-width="2"/></svg></div><h3>Just the two of you</h3><p>A private window, shared by two people.</p></div>
+        <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M6 4v8M10 6v6M14 4v9" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></div><h3>Notes in the fog</h3><p>Write on the misty glass and they see it.</p></div>
+        <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" fill="none" stroke="#fff" stroke-width="2"/><path d="M10 10l3-4" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></div><h3>A mood dial</h3><p>Let them know if it's an okay day or a tired one.</p></div>
+        <div class="feat"><div class="fi"><svg width="20" height="20" viewBox="0 0 20 20"><rect x="4" y="7" width="12" height="9" rx="1.5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8 11h4" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></div><h3>A drawer of keepsakes</h3><p>Notes, words and moments, saved to look back on.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="band how" id="how">
+  <section class="band faq" id="faq">
     <div class="wrap">
-      <h2>How we build</h2>
-      <div class="cards">
-        <div class="card"><div class="n" style="background:var(--blue)"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="6" fill="none" stroke="#fff" stroke-width="2.4"/><circle cx="10" cy="10" r="2" fill="#ffd54d"/></svg></div><h3>One clear job</h3><p>Each app does one thing you actually need, without clutter.</p></div>
-        <div class="card"><div class="n" style="background:var(--red)"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 3l2.2 4.6 5 .7-3.6 3.5.9 5L10 14.4 5.5 16.8l.9-5L2.8 8.3l5-.7z" fill="#fff"/></svg></div><h3>Made with care</h3><p>Real materials, soft light and small details, so it's a joy to open.</p></div>
-        <div class="card"><div class="n" style="background:#1aa35d"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 14l5-5 3 3 6-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Better each update</h3><p>We ship, listen to the people using it, and keep improving.</p></div>
+      <div>
+        <h2>Questions</h2>
+        <p class="sub">The short answers. Anything else, ask us on social.</p>
+      </div>
+      <div>
+        <details><summary>When can I download the apps?</summary><p>Uptick is coming to the App Store soon. Sill is still being built. Follow along and we'll share the day each one launches.</p></details>
+        <details><summary>Which devices do they work on?</summary><p>Both apps are made for iPhone.</p></details>
+        <details><summary>Who makes them?</summary><p><span data-studio>Vraj Builds</span> is a one-person independent studio. Every app is designed, built and supported in-house.</p></details>
+        <details><summary>How do I get help or share an idea?</summary><p id="help-text">Message us on social. We read everything and use it to decide what to improve next.</p></details>
       </div>
     </div>
   </section>
@@ -308,20 +339,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       { label: "TikTok", url: "" },
       { label: "X", url: "" }
     ],
-    // The cards under "Our apps". Each links to that app's section (#id).
+    // The cards under "The apps". Each links to that app's section (#id).
     apps: [
-      { id: "uptick", name: "Uptick", line: "Your habits, run like a portfolio", color: "#3d5afe", icon: "up" },
-      { id: "sill", name: "Sill", line: "A window for two", color: "#ecd88c", icon: "lamp" },
-      { id: "", name: "Next build", line: "Something new is on the bench", color: "transparent", icon: "dots", soon: true }
+      { id: "uptick", name: "Uptick", line: "Your habits, run like a portfolio", status: "Coming soon", color: "#6f63e8", icon: "up" },
+      { id: "sill", name: "Sill", line: "A window for two", status: "In development", color: "#e8d28a", icon: "lamp" },
+      { id: "", name: "Next build", line: "Something new is on the bench", status: "", color: "transparent", icon: "dots" }
     ]
   };
   /* ================================ */
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const icons = {
-    up: '<svg width="38" height="38" viewBox="0 0 40 40"><path d="M7 28l9-9 6 6 11-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="13" r="4" fill="#ffd54d"/></svg>',
-    lamp: '<svg width="40" height="40" viewBox="0 0 40 40"><path d="M11 20c0-7 4-12 9-12s9 5 9 12z" fill="#f3eee2"/><rect x="18.5" y="20" width="3" height="10" fill="#e5482e"/><ellipse cx="20" cy="31" rx="7" ry="2.5" fill="#e5482e"/></svg>',
-    dots: '<svg width="36" height="36" viewBox="0 0 36 36"><g fill="currentColor" opacity=".5"><circle cx="9" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><circle cx="27" cy="18" r="3"/></g></svg>'
+    up: '<svg width="36" height="36" viewBox="0 0 40 40"><path d="M7 28l9-9 6 6 11-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    lamp: '<svg width="40" height="40" viewBox="0 0 40 40"><path d="M11 20c0-7 4-12 9-12s9 5 9 12z" fill="#f3eee2"/><rect x="18.5" y="20" width="3" height="10" fill="#d4452c"/><ellipse cx="20" cy="31" rx="7" ry="2.5" fill="#d4452c"/></svg>',
+    dots: '<svg width="34" height="34" viewBox="0 0 36 36"><g fill="currentColor" opacity=".45"><circle cx="9" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><circle cx="27" cy="18" r="3"/></g></svg>'
   };
 
   document.querySelectorAll("[data-studio]").forEach(el => el.textContent = SITE.name);
@@ -329,7 +360,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   document.getElementById("year").textContent = new Date().getFullYear();
 
   document.getElementById("app-strip").innerHTML = SITE.apps.map(a => {
-    const inner = `<div class="ic" style="background:${esc(a.color)}">${icons[a.icon] || ""}</div><div><b>${esc(a.name)}</b><span>${esc(a.line)}</span></div>`;
+    const inner = `<div class="ic" style="background:${esc(a.color)}">${icons[a.icon] || ""}</div><div><b>${esc(a.name)}</b><span>${esc(a.line)}</span>${a.status ? `<em>${esc(a.status)}</em>` : ""}</div>`;
     return a.id ? `<a class="tile" href="#${esc(a.id)}">${inner}</a>` : `<div class="tile soon">${inner}</div>`;
   }).join("");
 
@@ -338,28 +369,44 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     ? live.map((s, i) => `<a class="btn${i ? " alt" : ""}" href="${esc(s.url)}">${esc(s.label)}</a>`).join("")
     : '<span class="soonlinks">Social links coming soon</span>';
 
-  /* Uptick's screen, drawn from the app's own design (sample numbers) */
-  const days = "ooooooo oomoooo ooooomo oooooom oooooo".split("").filter(c => c !== " ");
+  /* Uptick's habit screen, drawn from the app's design (sample numbers) */
+  const days = "oooooooomooooooooomooooooommoooo".split("").slice(0, 28);
   const uptick = `
     <div class="bar"><span class="chip">‹</span><span class="edit">Edit</span></div>
     <div class="name">Email in bed</div>
     <div class="price">$27<small>.56</small></div>
     <div class="chg">▲ 22.6% in 30 days</div>
     <svg viewBox="0 0 220 110">
-      <defs><linearGradient id="ua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d5afe" stop-opacity=".18"/><stop offset="1" stop-color="#3d5afe" stop-opacity="0"/></linearGradient>
-      <linearGradient id="uw" x1="0" x2="1"><stop offset="0" stop-color="#5470ff"/><stop offset="1" stop-color="#2e4ae6"/></linearGradient></defs>
+      <defs><linearGradient id="ua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b55e0" stop-opacity=".16"/><stop offset="1" stop-color="#4b55e0" stop-opacity="0"/></linearGradient>
+      <linearGradient id="uw" x1="0" x2="1"><stop offset="0" stop-color="#5d66f0"/><stop offset="1" stop-color="#3a44d6"/></linearGradient></defs>
       <path d="M0 92 L18 84 L30 88 L46 76 L62 80 L80 70 L96 74 L112 64 L126 68 L140 58 L156 61 L170 52 L170 110 L0 110Z" fill="url(#ua)"/>
-      <path d="M0 92 L18 84 L30 88 L46 76 L62 80 L80 70 L96 74 L112 64 L126 68 L140 58 L156 61 L170 52" fill="none" stroke="#3d5afe" stroke-width="2.2" stroke-linejoin="round"/>
-      <g fill="#fff" stroke="#3d5afe" stroke-width="1.5"><circle cx="30" cy="88" r="2.6"/><circle cx="62" cy="80" r="2.6"/><circle cx="126" cy="68" r="2.6"/></g>
+      <path d="M0 92 L18 84 L30 88 L46 76 L62 80 L80 70 L96 74 L112 64 L126 68 L140 58 L156 61 L170 52" fill="none" stroke="#4b55e0" stroke-width="2.2" stroke-linejoin="round"/>
+      <g fill="#fff" stroke="#4b55e0" stroke-width="1.5"><circle cx="30" cy="88" r="2.6"/><circle cx="62" cy="80" r="2.6"/><circle cx="126" cy="68" r="2.6"/></g>
       <rect x="182" y="58" width="22" height="48" rx="3" fill="url(#uw)"/>
-      <path d="M193 40c3 5 4 7 4 9a4 4 0 0 1-8 0c0-2 1-4 4-9z" fill="#ffc94a"/>
-      <path d="M176 108V44a17 17 0 0 1 34 0v64" fill="#fff" fill-opacity=".3" stroke="#c4cdf6" stroke-width="1.3"/>
+      <path d="M193 40c3 5 4 7 4 9a4 4 0 0 1-8 0c0-2 1-4 4-9z" fill="#f6c14a"/>
+      <path d="M176 108V44a17 17 0 0 1 34 0v64" fill="#fff" fill-opacity=".3" stroke="#c9c8ee" stroke-width="1.3"/>
     </svg>
     <div class="seg"><span>2 weeks</span><span class="on">Month</span><span>All</span></div>
     <p class="msg"><b>Every clean day counts.</b> <span>It's for your career, and it helps your health too.</span></p>
-    <div class="lbl"><b>Last five weeks</b><span>27 done · 5 missed</span></div>
+    <div class="lbl"><b>Last four weeks</b><span>25 done · 3 missed</span></div>
     <div class="grid">${days.map(d => `<i${d === "m" ? ' class="m"' : ""}></i>`).join("")}</div>`;
   document.querySelectorAll("[data-uptick-screen]").forEach(el => el.innerHTML = uptick);
+
+  /* A candle under a glass dome, Uptick's own symbol */
+  const dome = `
+    <defs><linearGradient id="dg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".45" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient>
+    <linearGradient id="dw" x1="0" x2="1"><stop offset="0" stop-color="#8a7ff2"/><stop offset=".6" stop-color="#6f63e8"/><stop offset="1" stop-color="#5146c8"/></linearGradient>
+    <radialGradient id="df" cx=".5" cy=".65" r=".6"><stop offset="0" stop-color="#fff8d6"/><stop offset=".55" stop-color="#ffc24a"/><stop offset="1" stop-color="#ff9a1f" stop-opacity="0"/></radialGradient>
+    <radialGradient id="dh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs>
+    <circle cx="50" cy="52" r="34" fill="url(#dh)"/>
+    <rect x="31" y="70" width="38" height="70" rx="5" fill="url(#dw)"/>
+    <ellipse cx="50" cy="71" rx="19" ry="4" fill="#a49cf6"/>
+    <path d="M50 62v8" stroke="#2b2b2b" stroke-width="1.8"/>
+    <path d="M50 38c5 8 7 12 7 16a7 7 0 0 1-14 0c0-4 2-8 7-16z" fill="url(#df)"/>
+    <path d="M12 142V54a38 38 0 0 1 76 0v88" fill="url(#dg)" stroke="#fff" stroke-opacity=".9" stroke-width="1.6"/>
+    <path d="M22 62a28 32 0 0 1 16-27" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".85"/>
+    <rect x="6" y="139" width="88" height="8" rx="4" fill="#b89766"/>`;
+  document.querySelectorAll("[data-dome]").forEach(el => el.innerHTML = dome);
 }
 </script>
 </body>
